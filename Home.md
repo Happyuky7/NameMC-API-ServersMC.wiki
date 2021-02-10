@@ -1,5 +1,19 @@
-Welcome to the NameMC-API-ServersMC wiki!
+# Welcome to the NameMC-API-ServersMC wiki!
 
-Comming Soon...
+## **Here you will find Detailed Information About the NameMC-API-ServersMC plugin**
 
-## [Discord](https://discord.gg/3EebYUyeUX)
+### [Commands](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Commands)
+### [Permissions](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Permissions)
+### [PlaceholderAPI](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/PlaceholderAPI)
+### [NameMC API](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/NameMCAPI)
+
+
+***
+
+## Direct Support if you have any questions
+
+| <a href="https://discord.gg/3EebYUyeUX">**Discord**</a> | 
+| --- |
+| <a href="https://discord.gg/3EebYUyeUX"><img src="https://raw.githubusercontent.com/HappyRogelio7/HappyRogelio7/main/Socials%20Logos/Discord.png" align='center'></a> |
+| <a href="https://discord.gg/3EebYUyeUX">`discord.gg/3EebYUyeUX`</a> |
+
