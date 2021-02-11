@@ -6,6 +6,7 @@
 - /namemc testreward = Perm: namemcapi.admin.cmd.testreward
 - /namemc perms = Perm: namemcapi.admin.cmd.perms
 - /namemc placeholder = Perm: namemcapi.admin.cmd.placeholder
+- /namemc check = Perm: namemcapi.admin.cmd.check
 ```
 
 ## Perms Command: /namemc perms
