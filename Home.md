@@ -4,7 +4,7 @@
 
 ### [Commands](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Commands)
 ### [Permissions](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Permissions)
-### [PlaceholderAPI](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/PlaceholderAPI)
+### [Placeholder and PlaceholderAPI](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/PlaceholderandPlaceholderAPI)
 ### [NameMC API](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/NameMCAPI)
 
 
