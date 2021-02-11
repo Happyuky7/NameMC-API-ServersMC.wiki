@@ -11,12 +11,25 @@ You can also find all the Variables of the plugin in the Official [Wiki](https:/
 
 ***
 
-### Placeholders:
+### Placeholders API:
 ```
 %namemcapi_prefix%
 %namemcapi_namemcweb%
 %namemcapi_ip%
 %namemcapi_player%
+```
+
+
+***
+
+***
+
+### Placeholders plugin:
+```
+%prefix%
+%namemcwebvote%
+%serverip%
+%otherplayer%
 ```
 
 
