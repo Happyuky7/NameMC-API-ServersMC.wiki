@@ -1,4 +1,3 @@
-
 # PlaceholderAPI:
 
 **To Use the Variables of PlaceholderAPI It is required to have installed version 2.10.6.**
@@ -21,6 +20,8 @@ You can also find all the Variables of the plugin in the Official [Wiki](https:/
 
 
 ***
+
+# PlaceholderAPI:
 
 ***
 
