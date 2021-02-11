@@ -21,7 +21,7 @@ You can also find all the Variables of the plugin in the Official [Wiki](https:/
 
 ***
 
-# PlaceholderAPI:
+# Placeholder:
 
 ***
 
