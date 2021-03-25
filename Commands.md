@@ -8,6 +8,7 @@
 - /namemc verify (Check your voten.)
 - /namemc info (information about the creator of the plugin and plugin and the NameMC public api.)
 - /namemc testreward (Test if he gives you the award | Command especially if you are a Non Premium player.)
+- /namemc testrewardbungee (Test if it gives you the award for BungeeCord | Command especially if you are a Non Premium player.)
 - /namemc check (Check manually if a player has voted on the server.)
 - /namemc perms (Perms plugin.)
 - /namemc placeholder (PlaceholderAPI Variables.)
