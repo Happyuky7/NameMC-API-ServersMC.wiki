@@ -7,6 +7,8 @@
 ### [Placeholder and PlaceholderAPI](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Placeholder-and-PlaceholderAPI)
 ### [NameMC API](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/NameMCAPI)
 
+### [Download](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/NameMC-API-1.0.3.jar)
+
 
 ***
 
