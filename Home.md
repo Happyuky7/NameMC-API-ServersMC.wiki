@@ -15,7 +15,7 @@
 
 [Download Dev! / The DEV versions are only available for versions higher than 1.17 & 1.18 or JAVA 17](https://github.com/HappyRogelio7/NameMC-API-ServersMC/tree/master/Dev-Version)
 
-[Download BETA! 1.0.4 / 1.18 Version Java 17 (DEV-103)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/Dev-Version/NameMC-API-1.0.4-DEV-103.jar
+[Download BETA! 1.0.4 / 1.18 Version Java 17 (DEV-103)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/Dev-Version/NameMC-API-1.0.4-DEV-103.jar)
 
 ---
 
