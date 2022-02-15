@@ -27,11 +27,11 @@ You can also find all the Variables of the plugin in the Official [Wiki](https:/
 
 ### Placeholders plugin:
 ```
-%prefix%
-%namemcwebvote%
-%serverip%
-%player%
-%otherplayer%
+<prefix>
+<%namemcwebvote>
+<serverip>
+<player>
+<otherplayer>
 ```
 
 
