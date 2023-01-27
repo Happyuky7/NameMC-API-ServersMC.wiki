@@ -3,19 +3,15 @@
 
 ## Download
 
-[Download / 1.17-1.19 Version Java 17](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/NameMC-API-1.0.3.jar)
-
-[Download / 1.8-1.16 Version java 11](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/NameMC-API-1.0.3.jar)
-
 [Download / Last Update Official](https://github.com/HappyRogelio7/NameMC-API-ServersMC/releases/tag/Updates)
 
 ---
 
 ## **Beta/Dev/Builds Versions**
 
-[Download Dev! / The DEV versions are only available for versions higher than 1.18 & 1.19 or JAVA 17](https://github.com/HappyRogelio7/NameMC-API-ServersMC/tree/master/Dev-Version)
+[Download Dev! / The DEV versions are only available for versions lasted minecraft version](https://github.com/HappyRogelio7/NameMC-API-ServersMC/tree/master/Dev-Version)
 
-[Download BETA! 1.0.4 / 1.19 Version Java 17 (DEV-103)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/Dev-Version/NameMC-API-1.0.4-DEV-103.jar)
+[Download BETA! 1.0.5 (DEV-100)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/Dev-Version/NameMC-API-1.0.5-DEV-100.jar)
 
 ---
 
@@ -26,6 +22,43 @@
 ### [Placeholder and PlaceholderAPI](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Placeholder-and-PlaceholderAPI)
 ### [NameMC API](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/NameMCAPI)
 
+
+---
+
+## Version Support
+
+> Lasted DEV (1.0.5-DEV-100) Update:
+- Currently Bukkit base is not used, Spigot or other versions are used.
+
+| Minecraft Version | Spigot | Paper | Purpur | MoHist |
+| -------------- | ------ | ----- | ------ | ------- |
+| 1.19.3 | ❔ Not Testing | ❔ Not Testing | ❔ Not Testing | ❔ Not Testing |
+
+> Lasted Update:
+- Currently Bukkit base is not used, Spigot or other versions are used.
+
+| Minecraft Version | Spigot | Paper | Purpur | MoHist |
+| -------------- | ------ | ----- | ------ | ------- |
+| 1.19.3 | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
+| 1.19 > 1.19.2 | ✅ | ✅ | ✅ | ❔ Not Full testing 1.19.2 Dev [Important: Mohist 1.19.2 is still experimental and the plugin compatibility is very close to 0%. If you plan to use it for production, please wait for it to be stable.] |
+| 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | ✅ (1.18.2) |
+| 1.17 > 1.17.1 | ✅ | ✅ | ✅ | Does not exist for this version. |
+| 1.16.5 | ✅ | ✅ | ✅ | ✅ |
+| 1.16 > 1.16.4 | ✅ | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
+| 1.15 > 1.15.2 | ✅ | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
+| 1.14 > 1.14.4 | ✅ | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
+| 1.13 > 1.13.2 | ✅ | ❔ No Testing | ❔ No Testing | Does not exist for this version. |
+| 1.12.2 | ✅ | ❔ No Testing | Does not exist for this version. | ❔ No Testing |
+| 1.12 > 1.12.1 | ✅ | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.11 > 1.11.2 | ✅ | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.10 > 1.10.2 | ✅ | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.9 > 1.9.4 | ✅ | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.8.8 > 1.8.9 | ✅ | ❔ No Testing | Does not exist for this version. | Does not exist for this version. |
+| 1.8 > 1.8.7 | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
+| 1.7 > 1.7.10 | :x: | :x: | Does not exist for this version. | :x: Deprecated Version 1.7.10 [Mohist 1.7.10 is deprecated, its usage is not recommended, and we do not provide support for it.] |
+| < 1.7 < | :x: | :x: | Does not exist for this version. | Does not exist for this version. |
+
+---
 
 ***
 
