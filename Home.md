@@ -3,7 +3,7 @@
 
 ## Download
 
-[Download / Last Update Official](https://github.com/HappyRogelio7/NameMC-API-ServersMC/releases/tag/Updates)
+[Download / Last Update Official](https://github.com/HappyRogelio7/NameMC-API-ServersMC/releases/)
 
 
 **NOTE:** Dev version `1.0.7-DEV-104` is not finished, messages and commands are still missing.
