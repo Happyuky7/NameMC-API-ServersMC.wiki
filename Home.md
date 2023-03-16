@@ -5,12 +5,18 @@
 
 [Download / Last Update Official](https://github.com/HappyRogelio7/NameMC-API-ServersMC/releases/tag/Updates)
 
-[Download / Dev Support 1.19.4 (1.2.20-DEV-101)](https://github.com/HappyRogelio7/SEPARE-WORLD-ITEMS/blob/master/SepareWorldItems-Downloads/Dev-Version/SepareWorldItems-1.2.20-DEV-101.jar)
+
+**NOTE:** Dev version `1.0.7-DEV-104` is not finished, messages and commands are still missing.
+
+[Download / Dev | RECODE | Support 1.19.4 (1.0.7-DEV-104)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-104.jar)
+
 ---
 
 ## **Beta/Dev/Builds Versions**
 
 [Download Dev! / The DEV versions are only available for versions lasted minecraft version](https://github.com/HappyRogelio7/NameMC-API-ServersMC/tree/master/Dev-Version)
+
+[Download / Dev | RECODE (1.0.7-DEV-104)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-104.jar)
 
 [Download BETA! 1.0.5 (DEV-100)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/raw/main/Dev-Version/NameMC-API-1.0.5-DEV-100.jar)
 
