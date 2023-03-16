@@ -47,7 +47,8 @@
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.19.3 | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
+| 1.19.4 | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
+| 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.19 > 1.19.2 | ✅ | ✅ | ✅ | Does not exist for this version. |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | Does not exist for this version. |
 | 1.17 > 1.17.1 | ✅ | ✅ | ✅ | Does not exist for this version. |
