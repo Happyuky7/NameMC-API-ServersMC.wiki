@@ -8,7 +8,7 @@
 
 **NOTE:** Dev version `1.0.7-DEV-105` is not finished, messages and commands are still missing.
 
-[Download / Dev | RECODE | Support 1.19.4 (1.0.7-DEV-105)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-105.jar)
+[Download / Dev | RECODE | Support 1.19.4 (1.0.7-DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
 
 ---
 
@@ -16,9 +16,9 @@
 
 [Download Dev! / The DEV versions are only available for versions lasted minecraft version](https://github.com/HappyRogelio7/NameMC-API-ServersMC/tree/master/Dev-Version)
 
-[Download / Dev | RECODE (1.0.7-DEV-105)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-105.jar)
+[Download / Dev | RECODE (1.0.7-DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
 
-[Download BETA! 1.0.7 (DEV-105)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-105.jar)
+[Download BETA! 1.0.7 (DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
 
 ---
 
@@ -34,12 +34,12 @@
 
 ## Version Support
 
-> Lasted DEV (1.0.7-DEV-104) Update:
+> Lasted DEV (1.0.7-DEV-108) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.19.4 | ✅ | ❔ Not Testing | ❔ Not Testing | ❔ Not Testing |
+| 1.19.4 | ✅ | ✅| ✅ | ❔ Not Testing |
 | 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Testing |
 
 > Lasted Update:
