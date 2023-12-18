@@ -8,7 +8,7 @@
 
 **NOTE:** Dev version `1.0.7-DEV-105` is not finished, messages and commands are still missing.
 
-[Download / Dev | RECODE | Support 1.19.4 (1.0.7-DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
+[Download / Dev | RECODE | Support 1.20.4 (1.0.7-DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
 
 ---
 
