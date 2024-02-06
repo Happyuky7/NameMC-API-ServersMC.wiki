@@ -3,51 +3,58 @@
 
 ## Download
 
-[Download / Last Update Official](https://github.com/HappyRogelio7/NameMC-API-ServersMC/releases/)
+[Download / Last Update Official](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
 
 
-**NOTE:** Dev version `1.0.7-DEV-105` is not finished, messages and commands are still missing.
+**NOTE:** LASTED IS DEV VERSION `1.0.7-DEV-115` 
 
-[Download / Dev | RECODE | Support 1.20.4 (1.0.7-DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
+[Download / Dev Last Update Official | Support 1.20.4 (1.0.7-DEV-115)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-115.jar)
 
 ---
 
 ## **Beta/Dev/Builds Versions**
 
-[Download Dev! / The DEV versions are only available for versions lasted minecraft version](https://github.com/HappyRogelio7/NameMC-API-ServersMC/tree/master/Dev-Version)
+[Download Dev! / The DEV versions are only available for versions lasted minecraft version](https://github.com/Happyuky7/NameMC-API-ServersMC/tree/master/Dev-Version)
 
-[Download / Dev | RECODE (1.0.7-DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
+[Download / Dev | RECODE (1.0.7-DEV-115)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-115.jar)
 
-[Download BETA! 1.0.7 (DEV-108)](https://github.com/HappyRogelio7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-108.jar)
+[Download BETA! 1.0.7 (DEV-115)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-115.jar)
 
 ---
 
 ## **Wiki**
 
-### [Commands](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Commands)
-### [Permissions](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Permissions)
-### [Placeholder and PlaceholderAPI](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/Placeholder-and-PlaceholderAPI)
-### [NameMC API](https://github.com/HappyRogelio7/NameMC-API-ServersMC/wiki/NameMCAPI)
+### [Commands](https://github.com/Happyuky7/NameMC-API-ServersMC/wiki/Commands)
+### [Permissions](https://github.com/Happyuky7/NameMC-API-ServersMC/wiki/Permissions)
+### [Placeholder and PlaceholderAPI](https://github.com/Happyuky7/NameMC-API-ServersMC/wiki/Placeholder-and-PlaceholderAPI)
+### [NameMC API](https://github.com/Happyuky7/NameMC-API-ServersMC/wiki/NameMCAPI)
 
 
 ---
 
 ## Version Support
 
-> Lasted DEV (1.0.7-DEV-108) Update:
+> Lasted DEV (1.0.7-DEV-115) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.19.4 | ✅ | ✅| ✅ | ❔ Not Testing |
-| 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Testing |
+| 1.20.4 | ✅ | ✅| ✅ | ❔ Not Testing |
+| 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Testing |
+| 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Testing |
+| 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Testing |
 
 > Lasted Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.19.4 | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing | ❔ Not Full Testing |
+| 1.20.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.19.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.19 > 1.19.2 | ✅ | ✅ | ✅ | Does not exist for this version. |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | Does not exist for this version. |
@@ -75,6 +82,6 @@
 
 | <a href="https://discord.gg/3EebYUyeUX">**Discord**</a> | 
 | --- |
-| <a href="https://discord.gg/3EebYUyeUX"><img src="https://raw.githubusercontent.com/HappyRogelio7/HappyRogelio7/main/Socials%20Logos/Discord.png" align='center'></a> |
+| <a href="https://discord.gg/3EebYUyeUX"><img src="https://raw.githubusercontent.com/Happyuky7/HappyRogelio7/main/Socials%20Logos/Discord.png" align='center'></a> |
 | <a href="https://discord.gg/3EebYUyeUX">`discord.gg/3EebYUyeUX`</a> |
 
