@@ -37,7 +37,7 @@
 > Lasted DEV (1.0.7-DEV-117) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Minecraft Version | Spigot | Paper | Purpur | MoHist |
+| Minecraft Version | Spigot | Paper | Purpur | Folia |
 | -------------- | ------ | ----- | ------ | ------- |
 | 1.20.4 | ✅ | ✅| ✅ | ❔ Not Testing |
 | 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Testing |
@@ -47,16 +47,14 @@
 > Lasted Update: **USING DEV VERSION**
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
-| Minecraft Version | Spigot | Paper | Purpur | MoHist |
+| Minecraft Version | Spigot | Paper | Purpur | Folia |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.20.4 | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** | ❔ Not Full Testing |
+| 1.20.4 | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** |
 | 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.19.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.19.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
-| 1.19 > 1.19.2 | ✅ | ✅ | ✅ | Does not exist for this version. |
+| 1.19 > 1.19.4 | ✅ | ✅ | ✅ | ❔ Not Full Testin |
 | 1.18 > 1.18.2 | ✅ | ✅ | ✅(1.18.2) | Does not exist for this version. |
 | 1.17 > 1.17.1 | ✅ | ✅ | ✅ | Does not exist for this version. |
 | 1.16.5 | ✅ | ✅ | ✅ | ✅ |
