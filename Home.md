@@ -6,9 +6,9 @@
 [Download / Last Update Official](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
 
 
-**NOTE:** LASTED IS DEV VERSION `1.0.7-DEV-115` 
+**NOTE:** LASTED IS DEV VERSION `1.0.7-DEV-117` 
 
-[Download / Dev Last Update Official | Support 1.20.4 (1.0.7-DEV-115)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-115.jar)
+[Download / Dev Last Update Official | Support 1.20.4 (1.0.7-DEV-117)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-117.jar)
 
 ---
 
@@ -16,9 +16,9 @@
 
 [Download Dev! / The DEV versions are only available for versions lasted minecraft version](https://github.com/Happyuky7/NameMC-API-ServersMC/tree/master/Dev-Version)
 
-[Download / Dev | RECODE (1.0.7-DEV-115)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-115.jar)
+[Download / Dev | RECODE (1.0.7-DEV-117)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-117.jar)
 
-[Download BETA! 1.0.7 (DEV-115)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-115.jar)
+[Download BETA! 1.0.7 (DEV-117)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-117.jar)
 
 ---
 
@@ -34,7 +34,7 @@
 
 ## Version Support
 
-> Lasted DEV (1.0.7-DEV-115) Update:
+> Lasted DEV (1.0.7-DEV-117) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
