@@ -44,12 +44,12 @@
 | 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Testing |
 | 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Testing |
 
-> Lasted Update:
+> Lasted Update: **USING DEV VERSION**
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | MoHist |
 | -------------- | ------ | ----- | ------ | ------- |
-| 1.20.4 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
+| 1.20.4 | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** | ❔ Not Full Testing |
 | 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.1 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
