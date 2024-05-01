@@ -51,6 +51,8 @@
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia |
 | -------------- | ------ | ----- | ------ | ------- |
+| 1.20.6 | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** |
+| 1.20.5 | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** |
 | 1.20.4 | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** | **USING DEV VERSION** |
 | 1.20.3 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
 | 1.20.2 | ✅ | ✅ | ✅ | ❔ Not Full Testing |
