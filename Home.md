@@ -3,10 +3,10 @@
 
 ## Download
 
-[Download / Last Update Official DEV VERSION `2.0.0-DEV-101`](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
+[Download / Last Update Official DEV VERSION `2.0.0-DEV-107`](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
 
 
-**NOTE:** LASTED IS DEV VERSION `2.0.0-DEV-101` 
+**NOTE:** LASTED IS DEV VERSION `2.0.0-DEV-107` 
 
 [Download / Support 1.20.6 (1.0.7-DEV-118)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-118.jar)
 
@@ -25,7 +25,7 @@
 
 ## Version Support
 
-> Lasted DEV (2.0.0-DEV-101) Update:
+> Lasted DEV (2.0.0-DEV-107) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia |
