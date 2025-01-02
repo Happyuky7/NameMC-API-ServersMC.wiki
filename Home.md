@@ -13,6 +13,8 @@
 
 ## **Wiki**
 
+**Note:** I'm still developing the new version so some things in the wiki may not be fully updated yet, I'll try to update them as soon as possible. ^^
+
 ### [Commands](https://github.com/Happyuky7/NameMC-API-ServersMC/wiki/Commands)
 ### [Permissions](https://github.com/Happyuky7/NameMC-API-ServersMC/wiki/Permissions)
 ### [Placeholder and PlaceholderAPI](https://github.com/Happyuky7/NameMC-API-ServersMC/wiki/Placeholder-and-PlaceholderAPI)
