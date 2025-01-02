@@ -23,7 +23,7 @@
 
 ## Version Support
 
-> Lasted DEV (2.0.0-DEV-107) Update:
+> Lasted DEV (2.0.0-DEV-110) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia |
