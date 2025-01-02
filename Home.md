@@ -3,10 +3,10 @@
 
 ## Download
 
-[Download / Last Update Official DEV VERSION `2.0.0-DEV-107`](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
+[Download / Last Update Official DEV VERSION `2.0.0-DEV-110`](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
 
 
-**NOTE:** LASTED IS DEV VERSION `2.0.0-DEV-107` 
+**NOTE:** LASTED IS DEV VERSION `2.0.0-DEV-110` 
 
 [Download / Support 1.20.6 (1.0.7-DEV-118)](https://github.com/Happyuky7/NameMC-API-ServersMC/blob/master/NameMC-API-ServersMC-Downloads/Dev-Version/NameMCAPI-1.0.7-DEV-118.jar)
 
