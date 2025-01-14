@@ -3,10 +3,10 @@
 
 ## Download
 
-[Download / Last Update Official DEV VERSION `2.0.0-DEV-119`](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
+[Download / Last Update Official DEV VERSION `2.0.0-DEV-120`](https://github.com/Happyuky7/NameMC-API-ServersMC/releases/)
 
 
-**NOTE:** LASTED IS DEV VERSION `2.0.0-DEV-119` 
+**NOTE:** LASTED IS DEV VERSION `2.0.0-DEV-120` 
 
 
 ---
@@ -25,7 +25,7 @@
 
 ## Version Support
 
-> Lasted DEV (2.0.0-DEV-119) Update:
+> Lasted DEV (2.0.0-DEV-120) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 - BungeeCord, Waterfall, etc.
 - Velocity, etc.
