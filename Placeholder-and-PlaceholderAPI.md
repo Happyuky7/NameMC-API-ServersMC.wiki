@@ -1,6 +1,6 @@
 # PlaceholderAPI:
 
-**To Use the Variables of PlaceholderAPI It is required to have installed version 2.10.6.**
+**To Use the Variables of PlaceholderAPI It is required**
 
 [Download PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/history)
 
@@ -11,12 +11,16 @@ You can also find all the Variables of the plugin in the Official [Wiki](https:/
 ***
 
 ### Placeholders API:
-```
-%namemcapi_prefix%
-%namemcapi_namemcweb%
-%namemcapi_ip%
-%namemcapi_player%
-```
+
+
+- `%namemcapi_ip%` - IP of the server.
+- `%namemcapi_player%` - Player Name.
+- `%namemcapi_uuid%`, `%namemcapi_uniqueid%`, `%namemcapi_playeruuid%` - Player UUID.
+- `%namemcapi_vote_link%` - Vote Link.
+- `%namemcapi_voted%` - Voted Player.
+- `%namemcapi_vote_boolean%` - Boolean Voted Player. (True or False)
+- `%namemcapi_reward%` - Reward Player.
+- `%namemcapi_reward_boolean%` - Boolean Reward Player. (True or False)
 
 
 ***
@@ -27,16 +31,11 @@ You can also find all the Variables of the plugin in the Official [Wiki](https:/
 
 ### Placeholders plugin:
 ```
-<prefix>
-<%namemcwebvote>
-<serverip>
-<player>
-<otherplayer>
+%prefix%
+%version%
+%author%
+%vote_link%
 ```
 
 
-***
 
-## Placeholder Command: /namemc placeholder
-
-![](https://raw.githubusercontent.com/HappyRogelio7/NameMC-API-ServersMC/main/wiki/imgs%20cmds/NameMC-API-CMD-PLACEHOLDER.png)
