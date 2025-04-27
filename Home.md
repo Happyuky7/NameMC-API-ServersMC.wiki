@@ -32,6 +32,7 @@
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | BungeeCord | Velocity |
 | -------------- | ------ | ----- | ------ | ------- | ------- | ------- |
+| 1.21.5 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
 | 1.21.4 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
 | 1.21.3 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
 | 1.21.2 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
@@ -51,6 +52,7 @@
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | BungeeCord | 
 | -------------- | ------ | ----- | ------ | ------- | ------- |
+| 1.21.5 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development
 | 1.21.4 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development
 | 1.21.3 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development
 | 1.21.2 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development
