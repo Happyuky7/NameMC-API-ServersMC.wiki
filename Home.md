@@ -25,13 +25,19 @@
 
 ## Version Support
 
-> Lasted DEV (2.0.0-DEV-122) Update:
+> Lasted DEV (2.0.0-DEV-123) Update:
 - Currently Bukkit base is not used, Spigot or other versions are used.
 - BungeeCord, Waterfall, etc.
 - Velocity, etc.
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | BungeeCord | Velocity |
 | -------------- | ------ | ----- | ------ | ------- | ------- | ------- |
+| 1.21.11 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.10 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.9 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.8 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.7 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.6 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
 | 1.21.5 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
 | 1.21.4 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
 | 1.21.3 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
@@ -52,6 +58,12 @@
 
 | Minecraft Version | Spigot | Paper | Purpur | Folia | BungeeCord | 
 | -------------- | ------ | ----- | ------ | ------- | ------- |
+| 1.21.11 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.10 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.9 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.8 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.7 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
+| 1.21.6 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development | ⚒️ In Development
 | 1.21.5 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development
 | 1.21.4 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development
 | 1.21.3 | ✅ | ✅| ✅ | ❔ Not Testing | ⚒️ In Development
